@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">Client710</string>
+    <string name="bohao">拨号键盘</string>
+    <string name="add_constacts">添加号码</string>
+    <string name="add_constacts_name">姓名</string>
+    <string name="add_constacts_num">电话号码</string>
+    <string name="calling">正在呼叫...</string>
+    <string name="phone">电话</string>
+    <string name="bdmsg">北斗短信</string>
+    <string name="picreco">拍照录音</string>
+    <string name="call_end">通话结束</string>
+    <string name="call_num_tips">请输入号码</string>
+    <string name="calllog">最近通话</string>
+    <string name="add_constacts_flnish">完成</string>
+    <string name="add_constacts_cancel">取消</string>
+    <string name="add_constacts_new">新建联系人</string>
+    <string name="cityselect_select_city">通讯录</string>
+    <string name="cityselect_hint_search_box">请输入联系人名或拼音</string>
+    <string name="cityselect_hot_city">常用联系人</string>
+    <string name="cityselect_located_city">最近</string>
+    <color name="cityselect_content_bg">#F3F3F3</color>
+    <string name="cityselect_nothing_found">没有搜索结果~</string>
+    <string name="cityselect_locating">没有最近联系人</string>
+    <string name="msg">短信</string>
+    <string name="call">呼叫</string>
+    <string name="del_contacts">删除联系人</string>
+    <string name="del_calllog">删除通话记录</string>
+    <string name="msg_log">信息</string>
+    <string name="bdmsg_log">北斗信息</string>
+    <string name="msg_lognew">新信息</string>
+    <string name="del_msglog">删除短信</string>
+    <string name="cancle">取消</string>
+    <string name="constat">收件人：</string>
+    <string name="bdnum">北斗号码</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="LTE_FW">4G发送频率</string>
+    <string name="BD_FW">北三发送频率</string>
+    <string name="WIFI_FW">wifi发送频率</string>
+    <string name="LTE_ADDRESS">4G服务器地址</string>
+    <string name="LTE_ADDRESS_PORT">4G服务器端口</string>
+    <string name="Loac">区域</string>
+    <string name="LoacAll">全球</string>
+    <string name="sendPort">发送方式</string>
+    <string name="sendPort1">北斗</string>
+    <string name="sendPort2">4G</string>
+    <string name="MODEL">模式</string>
+    <string name="MODEL1">手动模式</string>
+    <string name="MODEL2">自动模式</string>
+    <string name="MODEL3">北斗短信</string>
+    <string name="MODEL4">位置上报</string>
+    <string name="WIFI_ADDRESS">wifi服务器地址</string>
+    <string name="WIFI_ADDRESS_PORT">wifi服务器端口</string>
+    <string name="BEIDOU_ID">北三目的ID</string>
+    <string name="CLIENT_ID">终端ID</string>
+    <string name="PWD">加密</string>
+    <string name="PWDNO">不加密</string>
+    <string name="PWDMY">密钥</string>
+    <string name="set">设置</string>
+    <string name="bdinfo">北斗状态</string>
+    <string name="open4G">打开4G</string>
+    <string name="close4G">关闭4G</string>
+    <string name="openBD">打开北斗</string>
+    <string name="closeBD">关闭北斗</string>
+    <string name="open4GLTE">打开4G数据</string>
+    <string name="close4GLTE">关闭4G数据</string>
+
+    <string name="mqtt_userName">username</string>
+    <string name="mqtt_password">password</string>
+    <string name="mqtt_clientID">clientID</string>
+    <string name="mqtt_subscribe">subscribe</string>
+    <string name="mqtt_pushtopic">pushtopic</string>
+    <string name="mqtt_id">deviceID</string>
+    <string name="mqtt_flag">定位上报flag</string>
+    <string name="mqtt_flag1">WGS84</string>
+    <string name="mqtt_flag2">GNSS</string>
+
+    <string name="ONOFFLTE">4G模块</string>
+    <string name="ONOFFLTEDTA">4G数据</string>
+    <string name="ONOFFBD">北斗模块</string>
+    <string name="bdrssi">北斗</string>
+    <string name="bdrssiq">区域</string>
+    <string name="bdrssiw">全球</string>
+    <string name="lterssi">4G</string>
+    <string name="myApps">所有应用</string>
+    <string name="spt1">入站确认申请：</string>
+    <string name="spt2">频点：</string>
+    <string name="spt3">编码类别：</string>
+    <string-array name="spt1_options">
+        <item>1-不需要确认</item>
+        <item>2-需要确认</item>
+    </string-array>
+    <string-array name="spt2_options">
+        <item>2-lf1</item>
+        <item>3-lf2</item>
+        <item>4-lf4</item>
+    </string-array>
+    <string-array name="spt3_options">
+        <item>1-汉字</item>
+        <item>2-代码</item>
+        <item>3-混编</item>
+    </string-array>
+</resources>

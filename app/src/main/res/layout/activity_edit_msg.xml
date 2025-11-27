@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".phone.EditMsgActivity">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/color_title_bg">
+        <TextView
+            android:id="@+id/main_title_weather"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/msg_lognew"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/dp_30"
+            android:textSize="20sp"
+            android:textColor="@color/cityselect_theme_gray" />
+        <TextView
+            android:id="@+id/stop_msg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/dp_80"
+            android:layout_marginTop="@dimen/dp_35"
+            android:text="@string/cancle"
+            android:textSize="20sp"
+            android:textColor="@color/blue"
+            />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/dp_90"
+            android:background="@color/cityselect_shadow"/>
+    </RelativeLayout>
+
+    <include layout="@layout/msg_edit" />
+
+    <include layout="@layout/msg_edit2" />
+</LinearLayout>

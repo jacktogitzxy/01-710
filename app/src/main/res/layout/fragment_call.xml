@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+   >
+
+    <TextView
+        android:id="@+id/main_title_weather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/calllog"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/dp_30"
+        android:textSize="20sp"
+        android:textColor="@color/cityselect_theme_gray" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/cityselect_shadow"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_call"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/dp_90"
+        android:layout_marginBottom="@dimen/dp_120"
+        android:fadeScrollbars="false"
+        android:nestedScrollingEnabled="false"
+        android:scrollbars="vertical"
+        android:visibility="visible"
+        tools:listitem="@layout/item_calllog" />
+
+
+</RelativeLayout>

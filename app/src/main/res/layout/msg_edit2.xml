@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:background="@drawable/cp_search_box_bg"
+    android:orientation="vertical">
+    <TextView
+        android:id="@+id/edt_num"
+        android:text="输入长度:0"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="18dp"
+    android:layout_marginLeft="16dp"
+    android:layout_marginRight="16dp"
+    android:layout_marginTop="@dimen/dp_300"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:src="@drawable/ic_baseline_mail_outline_24"
+        android:scaleType="center"
+        tools:ignore="ContentDescription" />
+
+    <EditText
+        android:id="@+id/et_msg"
+        android:layout_width="@dimen/dp_422"
+        android:layout_height="wrap_content"
+        android:minLines="3"
+        android:inputType="textMultiLine"
+        android:background="@null"
+        android:gravity="center_vertical"
+        android:hint="@string/msg"
+        android:textColorHint="@color/cityselect_gray"
+        android:singleLine="false"
+        android:textColor="@color/cityselect_gray"
+        android:textSize="14sp"
+        tools:ignore="RtlHardcoded" />
+
+    <ImageView
+        android:id="@+id/iv_search_send"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:background="@drawable/bg_send"
+        android:src="@drawable/ic_baseline_arrow_upward_24"
+
+        tools:ignore="ContentDescription" />
+</LinearLayout>
+</LinearLayout>

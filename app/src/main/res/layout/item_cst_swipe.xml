@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_view_layout"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/dp_120"
+    android:layout_marginBottom="@dimen/dp_4"
+    android:layout_marginTop="@dimen/dp_4"
+    android:background="@color/white"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:stateListAnimator="@animator/lift_on_touch"
+    app:cardCornerRadius="8dp"
+    android:focusableInTouchMode="true"
+    android:focusable="true"
+    app:cardElevation="2dp">
+<com.zxy.client710.phone.view.SwipeMenuLayout
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:clickable="true"
+    android:paddingBottom="1dp"
+    app:ios="false"
+    app:leftSwipe="true"
+    app:swipeEnable="true">
+
+    <LinearLayout
+        android:id="@+id/ll_swap"
+        android:background="@color/layout_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_120"
+        android:gravity="center"
+        android:weightSum="3"
+        android:focusableInTouchMode="false"
+        android:focusable="false"
+        android:clickable="false"
+        android:orientation="horizontal">
+        <View
+            android:id="@+id/msg_state"
+            android:layout_width="@dimen/dp_10"
+            android:layout_height="@dimen/dp_10"
+            android:layout_marginLeft="@dimen/dp_15"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:clickable="false"
+            android:background="@color/blue"/>
+
+        <ImageView
+            android:layout_width="@dimen/dp_80"
+            android:layout_height="@dimen/dp_80"
+            android:src="@drawable/ic_author_black_24dp"
+            android:layout_marginLeft="@dimen/dp_15"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:clickable="false"
+            />
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/dp_15"
+            android:paddingTop="@dimen/dp_15"
+            android:focusableInTouchMode="false"
+            android:focusable="false"
+            android:clickable="false"
+            >
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/msg_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center|end"
+                android:gravity="center_vertical"
+                android:lines="1"
+                android:textSize="20sp"
+                android:text="13632744653"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                android:clickable="false"
+                android:textColor="@color/black" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/msg_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@+id/msg_phone"
+                android:layout_alignParentRight="true"
+                android:gravity="center_vertical|right"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                android:clickable="false"
+                android:lines="1"
+                android:text="2018-5-1 12:00:00"
+                android:drawableRight="@drawable/ic_baseline_keyboard_arrow_right_24"
+                android:textColor="@color/color_gray" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/msg_txt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/msg_phone"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                android:clickable="false"
+                android:textSize="20sp"
+                android:lines="2"
+                android:text="这种设计风格，但是众所周知，5.0推出不可能所有的设备全部都更新到最新版本，为了在早期版本上实现新的功能（这些新功能比如从源码注释中解读到backgroundTint属性，根据文本内容自适应大小等），即为了新特性同样可以兼容老版本"
+                android:textColor="@color/color_gray" />
+        </RelativeLayout>
+    </LinearLayout>
+
+    <!-- 以下都是侧滑菜单的内容依序排列 -->
+
+
+    <Button
+        android:id="@+id/btnUnRead"
+        android:layout_width="120dp"
+        android:layout_height="match_parent"
+        android:background="#ecd50a"
+        android:clickable="true"
+        android:text="标记已读"
+        android:scaleType="center"
+        android:src="@drawable/ic_baseline_delete_forever_24_w"
+        android:textColor="@android:color/white"/>
+
+    <ImageButton
+        android:id="@+id/btnDelete"
+        android:layout_width="60dp"
+        android:layout_height="match_parent"
+        android:background="@color/read"
+        android:scaleType="center"
+        android:src="@drawable/ic_baseline_delete_forever_24_w"
+        android:textColor="@android:color/white"/>
+
+</com.zxy.client710.phone.view.SwipeMenuLayout>
+</androidx.cardview.widget.CardView>

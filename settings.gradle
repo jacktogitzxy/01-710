@@ -1,0 +1,3 @@
+include ':ase_model'
+include ':app'
+rootProject.name = "Client710"

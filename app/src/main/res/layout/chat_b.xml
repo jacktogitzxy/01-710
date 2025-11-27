@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="right"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/tv"
+        android:layout_width="@dimen/dp_402"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="8dp"
+        android:background="@drawable/bg_tvb"
+        android:gravity="left"
+        android:textSize="20sp"
+        android:paddingBottom="6dp"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="6dp"
+        android:text="111"
+        android:textIsSelectable="true"
+        android:focusableInTouchMode="true"
+        android:focusable="true"
+        android:textColor="@color/white" />
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2024-07-05 12:12:12"
+        android:gravity="center"
+        android:textColor="@color/cityselect_gray"
+        />
+
+</LinearLayout>

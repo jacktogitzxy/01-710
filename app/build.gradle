@@ -1,0 +1,95 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+    id 'kotlin-android-extensions'
+    id 'org.greenrobot.greendao'
+}
+
+android {
+    compileSdkVersion 30
+    buildToolsVersion "30.0.2"
+
+    defaultConfig {
+        applicationId "com.zxy.client710"
+        minSdkVersion 17
+        targetSdkVersion 30
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        ndk {
+            moduleName "JNISample"
+            abiFilters "arm64-v8a", "armeabi-v7a" ,"x86"
+        }
+        renderscriptTargetApi 25
+        renderscriptSupportModeEnabled true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+    splits {
+        abi {
+            enable true
+            reset()
+            include 'x86', 'armeabi-v7a',"arm64-v8a"
+            universalApk true
+        }
+    }
+    repositories {
+        flatDir {
+            dirs 'libs'
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+    implementation 'androidx.core:core-ktx:1.2.0'
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'com.google.android.material:material:1.1.0'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    testImplementation 'junit:junit:4.+'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+    // 底部菜单
+    implementation('com.flyco.tablayout:FlycoTabLayout_Lib:2.1.0@aar') {
+        exclude group: 'com.android.support', module: 'support-v4'
+    }
+    implementation 'pub.devrel:easypermissions:1.2.0'
+    implementation 'org.greenrobot:greendao:3.3.0'
+    implementation 'com.belerweb:pinyin4j:2.5.0'
+    implementation 'com.ms-square:etsyblur:0.2.1'
+    implementation 'com.github.princekin-f:EasyFloat:1.3.4'
+    compile project(path: ':ase_model')
+   // implementation(name:'ase_model', ext:'aar')
+    //MQTT
+    implementation 'org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.4'
+    implementation 'org.eclipse.paho:org.eclipse.paho.android.service:1.1.1'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.0.0'
+    implementation 'com.google.code.gson:gson:2.8.6'
+}
+// 配置 greendao 参数
+greendao {
+    schemaVersion 1 // 数据库当前版本
+    targetGenDir 'src/main/java' // 生成数据库文件的目录
+    daoPackage "com.zxy.client710.phone.database" // 生成的 DAO、DaoMaster 和 DaoSession 的包名称(默认为源实体的包名称)
+    // generateTests 设为 true 以自动生成单元测试
+    // targetGenDirTests 生成的单元测试应存储的目录(默认为 src/androidTest/java)
+}

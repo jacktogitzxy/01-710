@@ -1,0 +1,578 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/background_card">
+    <TextView
+        android:id="@+id/bdlat"
+        style="@style/menu_text_styleb"
+        android:layout_marginTop="@dimen/dp_10"
+        android:layout_marginLeft="@dimen/dp_20"
+        android:textSize="15sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:id="@+id/main_wifi_add"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/dp_50"
+        tools:ignore="MissingConstraints">
+
+
+
+
+
+
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/wifi_add_test"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:focusable="false"
+                android:visibility="visible"
+                android:text="@string/Loac" />
+            <RadioGroup
+                android:id="@+id/radioGroup1test"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="100px"
+                >
+
+                <RadioButton
+                    android:id="@+id/radioGroupButton0test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="20px"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="0"
+                    android:text="@string/MODEL1" />
+
+                <RadioButton
+                    android:id="@+id/radioGroupButton1test"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="1"
+                    android:text="@string/MODEL2" />
+
+            </RadioGroup>
+            <ImageView
+                android:id="@+id/set8"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:layout_marginLeft="300px"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/quyull"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:focusable="false"
+                android:visibility="invisible"
+                android:text="@string/Loac" />
+            <RadioGroup
+                android:id="@+id/radioGroup2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="100px"
+                >
+                <RadioButton
+                    android:id="@+id/radioGroupButton3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="20px"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="0"
+                    android:text="@string/Loac" />
+                <RadioButton
+                    android:id="@+id/radioGroupButton4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="1"
+                    android:text="@string/LoacAll" />
+            </RadioGroup>
+<!--            <ImageView-->
+<!--                android:id="@+id/set8"-->
+<!--                android:layout_width="100px"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:padding="10px"-->
+<!--                android:layout_gravity="right"-->
+<!--                android:layout_marginLeft="400px"-->
+<!--                android:scaleType="fitXY"-->
+<!--                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />-->
+        </LinearLayout>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:focusable="false"
+            android:layout_marginLeft="30px"
+            android:layout_marginRight="20px"
+            android:src="@mipmap/fgx"/>
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/wifi_add_5"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:focusable="false"
+                android:text="@string/MODEL" />
+            <RadioGroup
+                android:id="@+id/radioGroup1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="100px"
+                >
+
+                <RadioButton
+                    android:id="@+id/radioGroupButton0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:layout_gravity="left"
+                    android:layout_marginLeft="20px"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="0"
+                    android:text="@string/MODEL3" />
+
+                <RadioButton
+                    android:id="@+id/radioGroupButton1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="1"
+                    android:text="@string/MODEL4" />
+
+            </RadioGroup>
+            <ImageView
+                android:id="@+id/set9"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:layout_marginLeft="300px"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:weightSum="3"
+            android:id="@+id/bdsendll"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:focusable="false"
+                android:layout_weight="1"
+                android:text="@string/BD_FW" />
+            <EditText
+                android:id="@+id/et_beidou"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:hint="北三"
+                android:maxLines="1"
+                android:focusable="true"
+                android:inputType="number"
+                android:focusableInTouchMode="true"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="28px"/>
+
+            <ImageView
+                android:id="@+id/set2"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:focusable="false"
+            android:layout_marginLeft="30px"
+            android:layout_marginRight="20px"
+            android:src="@mipmap/fgx"/>
+        <LinearLayout style="@style/menu_layout_style"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:weightSum="3"
+            android:id="@+id/bdsendll2"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:focusable="false"
+                android:layout_weight="1"
+                android:text="@string/BEIDOU_ID" />
+            <EditText
+                android:id="@+id/et_beidou_id"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:hint="北三目的ID"
+                android:maxLines="1"
+                android:focusable="true"
+                android:inputType="number"
+                android:focusableInTouchMode="true"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="28px"/>
+
+            <ImageView
+                android:id="@+id/set10"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+        <LinearLayout style="@style/menu_layout_style"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:weightSum="3"
+            android:id="@+id/bdsendll3"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:focusable="false"
+                android:layout_weight="1"
+                android:text="@string/CLIENT_ID" />
+            <EditText
+                android:id="@+id/et_clent_id"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:hint="终端ID"
+                android:maxLines="1"
+                android:focusable="true"
+                android:inputType="number"
+                android:focusableInTouchMode="true"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="28px"/>
+
+            <ImageView
+                android:id="@+id/set11"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:focusable="false"
+                android:text="@string/PWD" />
+            <RadioGroup
+                android:id="@+id/radioGroup3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="100px"
+                >
+                <RadioButton
+                    android:id="@+id/radioGroupButton5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="left"
+                    android:checked="true"
+                    android:layout_marginLeft="20px"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="0"
+                    android:text="@string/PWDNO" />
+                <RadioButton
+                    android:id="@+id/radioGroupButton6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="1"
+                    android:text="@string/PWD" />
+            </RadioGroup>
+            <ImageView
+                android:id="@+id/set12"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:layout_marginLeft="360px"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/miyao_ll"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:visibility="gone"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:id="@+id/client_wifi"
+                android:textSize="28px"
+                android:focusable="false"
+                android:text="@string/PWDMY" />
+
+            <ImageView
+                android:id="@+id/img_left0"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/ic_baseline_keyboard_arrow_left_24"
+                android:focusable="false"
+                android:layout_marginLeft="115px"
+                android:scaleType="fitXY"
+                />
+            <com.zxy.client710.view.TextViewM
+                android:id="@+id/wifi_client"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="密钥1"
+                android:textSize="28px"
+                android:textColor="@color/black"
+                android:gravity="center"
+                android:singleLine="true"
+                android:inputType="textNoSuggestions"
+                android:ellipsize="marquee"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:marqueeRepeatLimit="marquee_forever"
+                />
+
+            <ImageView
+                android:id="@+id/img_right0"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:layout_gravity="right|center_vertical"
+                android:scaleType="fitXY"
+                android:focusable="false"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            >
+            <TextView
+                style="@style/menu_text_styleb"
+                android:textSize="28px"
+                android:focusable="false"
+                android:text="@string/ONOFFBD" />
+            <RadioGroup
+                android:id="@+id/radioGroup5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginLeft="100px"
+                >
+                <RadioButton
+                    android:id="@+id/radioGroupButton9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="left"
+                    android:checked="true"
+                    android:layout_marginLeft="20px"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="0"
+                    android:text="@string/openBD" />
+                <RadioButton
+                    android:id="@+id/radioGroupButton10"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="right"
+                    android:textColor="@color/black"
+                    android:textSize="28px"
+                    android:tag="1"
+                    android:text="@string/closeBD" />
+            </RadioGroup>
+            <ImageView
+                android:id="@+id/set14"
+                android:layout_width="100px"
+                android:layout_height="match_parent"
+                android:padding="10px"
+                android:layout_gravity="right"
+                android:layout_marginLeft="250px"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_baseline_keyboard_arrow_right_24" />
+        </LinearLayout>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:focusable="false"
+            android:layout_marginLeft="30px"
+            android:layout_marginRight="20px"
+            android:src="@mipmap/fgx"/>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/wifi_add_8"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:orientation="horizontal"
+            >
+            <TextView
+                android:id="@+id/enterBD"
+                android:textColor="@color/black"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="确定"
+                android:background="@drawable/btn_bg"
+                android:clickable="true"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:visibility="invisible"
+                />
+
+            <TextView
+                android:id="@+id/cancleBD"
+                android:textColor="@color/black"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/btn_bg"
+                android:gravity="center"
+                android:text="取消"
+                android:clickable="true"/>
+
+        </LinearLayout>
+
+        <LinearLayout style="@style/menu_layout_style"
+            android:id="@+id/wifi_add_9"
+            android:layout_marginLeft="20px"
+            android:layout_marginRight="20px"
+            android:layout_marginTop="10px"
+            android:weightSum="8"
+            android:orientation="horizontal"
+            >
+            <TextView
+                android:id="@+id/power_off"
+                android:textColor="@color/black"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="关机"
+                android:background="@drawable/btn_bg"
+                android:clickable="true"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:visibility="invisible"
+                />
+            <TextView
+                android:id="@+id/delete_miyao"
+                android:textColor="@color/black"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="删除密钥"
+                android:background="@drawable/btn_bg"
+                android:clickable="true"/>
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:focusable="false"
+                android:focusableInTouchMode="false"
+                android:visibility="invisible"
+                />
+
+            <TextView
+                android:id="@+id/resetData"
+                android:textColor="@color/black"
+                android:textSize="28px"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:background="@drawable/btn_bg"
+                android:gravity="center"
+                android:text="恢复出厂设置"
+                android:clickable="true"/>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

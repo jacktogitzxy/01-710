@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="252px"
+    android:layout_height="252px"
+    android:orientation="vertical"
+    android:background="@drawable/groupborder"
+    android:layout_marginLeft="10dp"
+    android:gravity="center">
+
+    <!--<androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:foreground="?android:attr/selectableItemBackground"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">-->
+        <ImageView
+            android:id="@+id/iv_app_item"
+            android:layout_width="140px"
+            android:layout_height="140px"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_gravity="center_horizontal" />
+        <TextView
+            android:id="@+id/tv_app_item"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#9EA4A8"
+            android:gravity="center"
+            android:maxEms="10"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textSize="20sp"
+            android:layout_gravity="center_horizontal"/>
+<!--        </LinearLayout>
+    </androidx.cardview.widget.CardView>-->
+</LinearLayout>
